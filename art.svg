@@ -1,0 +1,7 @@
+<svg viewBox="0 0 360 300" role="img" aria-label="Illustration of a house, a laptop and a light bulb" stroke="#0d1b2e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<circle cx="245" cy="105" r="88" fill="#8ab4e8" stroke="none"/><rect x="16" y="150" width="120" height="125" rx="60" fill="#5b8cff" stroke="none"/>
+<path d="M70 150 160 80l90 70v110H70Z" fill="#fff"/><path d="M52 162 160 76l108 86" stroke="#4b93ff" stroke-width="14"/>
+<path d="M95 175h38v38H95ZM187 175h38v38h-38Z" fill="#94bfff"/><path d="M142 260v-52h36v52" fill="#5b8cff"/>
+<path d="M300 60c-22 0-34 16-34 32 0 18 18 22 18 42h32c0-20 18-24 18-42 0-16-12-32-34-32Z" fill="#d8e7fd"/><path d="M288 146h24M292 158h16M300 36V22M258 50l-10-10M342 50l10-10"/>
+<path d="M208 212h104v62H208Z" fill="#0d1b2e"/><path d="m243 230-14 13 14 13m34-26 14 13-14 13" stroke="#8ab4e8"/><path d="M192 276h136" stroke-width="10"/>
+<path d="M42 275v-45" /><ellipse cx="42" cy="212" rx="20" ry="30" fill="#8fd1a8"/><path d="M10 280h340"/></svg>
